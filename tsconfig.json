@@ -2,11 +2,10 @@
   "include": ["src"],
   "compilerOptions": {
     "lib": ["es6", "dom"],
-    "jsx": "react",
+    "jsx": "react-jsx",
     "allowJs": true,
     "declaration": true,
-    "sourceMap": true,
-    "declarationMap": true,
+    "sourceMap": false,
     "importHelpers": true,
     "strict": true,
     "noImplicitAny": true,
@@ -14,6 +13,7 @@
     "strictFunctionTypes": true,
     "esModuleInterop": true,
     "skipLibCheck": true,
-    "forceConsistentCasingInFileNames": true
+    "forceConsistentCasingInFileNames": true,
+    "declarationDir": "types"
   }
 }
