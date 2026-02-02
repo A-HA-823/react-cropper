@@ -93,7 +93,7 @@
         "rimraf": "^4.4.0",
         "rollup": "^3.19.0",
         "rollup-plugin-bundle-size": "^1.0.3",
-        "rollup-plugin-delete": "^2.0.0",
+        "rollup-plugin-delete": "^3.0.2",
         "rollup-plugin-dts": "^5.2.0",
         "rollup-plugin-postcss": "^4.0.2",
         "rollup-plugin-serve": "^2.0.2",
